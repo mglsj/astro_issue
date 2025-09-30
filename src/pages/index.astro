@@ -1,4 +1,5 @@
 ---
+import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 
 const md = await getCollection("md");
@@ -16,7 +17,7 @@ const json = await getCollection("json");
 						<li>
 							<h2>{post.data.title}</h2>
 							{post.data.cover && (
-								<img
+								<Image
 									src={post.data.cover}
 									alt={post.data.title}
 								/>
@@ -33,7 +34,7 @@ const json = await getCollection("json");
 						<li>
 							<h2>{post.data.title}</h2>
 							{post.data.cover && (
-								<img
+								<Image
 									src={post.data.cover}
 									alt={post.data.title}
 								/>
